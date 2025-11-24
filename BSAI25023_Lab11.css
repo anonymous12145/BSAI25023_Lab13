@@ -1,0 +1,246 @@
+.topnav
+{
+    background-color: #1c285e ;
+    color: #ffffff;
+    overflow: hidden;
+    word-spacing: 50%;
+    height: 50px;
+    font-size: 25px;
+    align-content: center;
+
+}
+.topnav a:hover
+{
+    background-color: #858585;
+}
+.tab {
+  position: relative;
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  transition: color 0.3s ease;
+}
+
+.tab::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #fff;
+  transition: width 0.3s ease;
+}
+
+.tab:hover {
+  color: #b0c4de;
+}
+
+.tab:hover::after {
+  width: 100%;
+}
+.right-links
+{
+display: flex;
+justify-content: center; 
+}
+.left-links
+{
+display: flex;
+justify-content: left; 
+}
+.tab
+{
+    color: #ffffff;
+    font-style: normal;
+    text-decoration: none;
+}
+.bg {
+  background: linear-gradient(180deg, #f2f5ff 0%, #c7d5ff 100%);
+}
+.product {
+  opacity: 0;
+  animation: fadeIn 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+.image-container {
+  position: relative;
+  width: 100%;
+  height: 100vh; 
+  overflow: hidden;
+}
+
+.main-image {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+.Font
+{
+  font-style: italic;
+  font: bolder;
+  font-size: 50px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.overlay-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: left;
+  padding: 20px 40px;
+  border-radius: 10px;
+}
+.button-group {
+  position: absolute;
+  top: 125%;      
+  left: 50%; 
+  transform: translate(-50%, -50%);
+  display: flex;
+  gap: 20px;
+}
+
+.img-btn {
+  background-color: #1e2d4c;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 25px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.img-btn2 {
+  background-color: white;
+  color: #1c285e;
+  border: none;
+  padding: 12px 25px;
+  font-size: 25px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: flex;
+  transform: translate(0%, 0%);
+  position: absolute;
+}
+
+.product-details {
+  padding: 20px;
+  color: white;
+}
+
+.product-details h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.product-details p {
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+
+.Heading
+{
+  background-color: #fff ;
+  color: #1e2d4c ;
+  height: 50px;
+  text-align: center;
+  align-items: center;
+  font-size: 40px;
+  border-radius: 10px;
+}
+.products
+{
+display: flex;
+flex-direction: column;
+gap: 50px;
+}
+.products p
+{
+  color: white;
+}
+.product
+{
+  margin-top: 50px;
+  margin-left: 100px;
+  margin-right: 100px;
+background-color: #476cb6;
+border-radius: 10px;
+  transition: all 0.3s ease;
+  box-shadow: #1c285e;
+  display: flex;
+
+}
+.product:hover
+{
+  transform: scale(1.05);
+}
+.pr-Img {
+  width: 350px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin: 20px;
+}
+
+.Contact
+{
+  color: #ffffff;
+  background-color: #324d7a;
+  text-align: center;
+}
+.Con
+{
+  color: #1e2d4c;
+}
+.img-btn:hover {
+  background-color: #324d7a;
+  transform: scale(1.05);
+}
+
+.img-btn2:hover {
+  background-color: #779ddf;
+  transform: scale(1.05);
+}
+
+.about-section, .contact-section {
+  background-color: white;
+  color: #1e2d4c;
+  padding: 50px 100px;
+  border-radius: 10px;
+  margin: 50px auto;
+  max-width: 900px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.about-section:hover, .contact-section:hover {
+  transform: scale(1.02);
+}
+
+.about-section h1, .contact-section h1 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 20px;
+  color: #1c285e;
+}
+
+.about-section p, .contact-section p {
+  font-size: 18px;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+.contact-section p {
+  text-align: center;
+}
